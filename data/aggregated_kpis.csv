@@ -1,0 +1,6 @@
+entity_type,total_records,mean_ndvi_index,p95_projected_yield_tons,anomaly_count
+Corn (Zea mays),234,54.04,103.36,23
+Soybeans (Glycine max),248,53.51,109.69,19
+Winter Wheat,231,52.13,102.59,30
+Canola,242,49.86,101.98,23
+Sorghum,245,51.4,103.2,21
